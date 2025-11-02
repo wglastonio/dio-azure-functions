@@ -1,0 +1,45 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug fnGetAllMovies",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/fnGetAllMovies/bin/Debug/net9.0/fnGetAllMovies.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/fnGetAllMovies",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "sourceFileMap": {
+                "/Views": "${workspaceFolder}/fnGetAllMovies/Views"
+            }
+        },
+        {
+            "name": "Debug fnGetMovieDetail",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/fnGetMovieDetail/bin/Debug/net9.0/fnGetMovieDetail.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/fnGetMovieDetail",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "sourceFileMap": {
+                "/Views": "${workspaceFolder}/fnGetMovieDetail/Views"
+            }
+        }
+    ]
+}

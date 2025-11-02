@@ -1,0 +1,61 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build fnGetAllMovies",
+            "type": "process",
+            "command": "dotnet",
+            "args": [
+                "build",
+                "fnGetAllMovies/fnGetAllMovies.csproj"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "build fnGetMovieDetail",
+            "type": "process",
+            "command": "dotnet",
+            "args": [
+                "build",
+                "fnGetMovieDetail/fnGetMovieDetail.csproj"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "run fnGetAllMovies",
+            "type": "process",
+            "command": "func",
+            "args": [
+                "start",
+                "--script-root",
+                "fnGetAllMovies"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "run fnGetMovieDetail",
+            "type": "process",
+            "command": "func",
+            "args": [
+                "start",
+                "--script-root",
+                "fnGetMovieDetail"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            }
+        }
+    ]
+}

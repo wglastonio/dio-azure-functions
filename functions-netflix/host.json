@@ -1,0 +1,17 @@
+{
+  "version": "2.0",
+  "extensions": {
+    "http": {
+      "routePrefix": "api"
+    }
+  },
+  "logging": {
+    "logLevel": {
+      "default": "Information",
+      "Function": "Information",
+      "Host.Results": "Information",
+      "Host.Triggers": "Information"
+    }
+  },
+  "functionTimeout": "00:10:00"
+}
